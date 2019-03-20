@@ -2,6 +2,7 @@
 The table "accounts" consists the brief information about users.
 
  `SELECT * FROM newschema.accounts;` 
+
 ```
 4468	Maria
 46503	Maria
@@ -264,14 +265,6 @@ The table "accounts" connected with table "numbers" by "UID".
 ```
 As I can see there are 3 UID with 2 numbers.
 
-`select  * from `
-`(SELECT count(*) as cnt, numbers.UID FROM newschema.numbers group by UID) as a`
-`where cnt > 1 Order by a.UID;`
-```
-2	4468
-2	19047
-2	40156
-```
 
 
 
