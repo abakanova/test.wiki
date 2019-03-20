@@ -1,5 +1,5 @@
 # Tables and contents
-## Table "account"
+## Table "Account"
 The table "accounts" consists the brief information about users.
 
 ![](https://github.com/abakanova/test/blob/master/accounts2.JPG)
@@ -8,7 +8,7 @@ And I check if there are several users in one UID
 
 ![](https://github.com/abakanova/test/blob/master/accounts3.JPG)
 
-## Table "numbers"
+## Table "Numbers"
 The table "accounts" is connected with table "numbers" by "UID".
 
 ![](https://github.com/abakanova/test/blob/master/numbers1.JPG)
@@ -36,6 +36,12 @@ service. The user notes the number for forwarding. Then the routing service appl
 If somebody calls to number in "From" column this call will be routed to number in "To" column.
 
 ![](https://github.com/abakanova/test/blob/master/call_forwarding.JPG)
+
+## Table "Rates"
+
+This table shows a charge of all types of calls. But there is no information about tariffication. So I decided to take the charge for one call. 
+
+![](https://github.com/abakanova/test/blob/master/rates.JPG)
 
 
 ## First task.
