@@ -177,10 +177,10 @@ And I check if there are several users in one UID
 1	99499	Tom
 1	99653	Olga
 ```
-The table "accounts" connected with table "numbers" by "UID".
- And I also check if there are several numbers in one UID.
+The table "accounts" is connected with table "numbers" by "UID".
+And I also check if there are several numbers in one UID.
 ```
- 1	2502
+1	2502
 1	2770
 1	3048
 2	4468
