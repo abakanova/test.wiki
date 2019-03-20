@@ -265,7 +265,7 @@ The table "accounts" connected with table "numbers" by "UID".
 ```
 As I can see there are 3 UID with 2 numbers.
 
-
+![](https://github.com/abakanova/test/blob/aa41754fd67d03e8f40b1ea86f96f034a7e3dfcf/accounts1.JPG)
 
 
 ## First task.
