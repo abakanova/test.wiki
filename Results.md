@@ -1,4 +1,5 @@
-## Tables and contents
+# Tables and contents
+## Table "account"
 The table "accounts" consists the brief information about users.
 
 ![](https://github.com/abakanova/test/blob/master/accounts2.JPG)
@@ -7,11 +8,17 @@ And I check if there are several users in one UID
 
 ![](https://github.com/abakanova/test/blob/master/accounts3.JPG)
 
+## Table "numbers"
 The table "accounts" is connected with table "numbers" by "UID".
+
+![](https://github.com/abakanova/test/blob/master/numbers1.JPG)
+
 And I also check if there are several numbers in one UID.
 As I can see there are 3 UID with 2 numbers.
 
 ![](https://github.com/abakanova/test/blob/aa41754fd67d03e8f40b1ea86f96f034a7e3dfcf/accounts1.JPG)
+
+## Table "Call_logs"
 
 As I understand table "Call_logs" consists information about calls. It shows which UID has the call, the direction of the call, the time of beginning and finishing. 
 
@@ -22,9 +29,12 @@ So I may count the duration of each call.
 ![](https://github.com/abakanova/test/blob/master/call_logs2.JPG)
  There are two types of calls for UID. The UID field shows who took part in a call. Out means outgoing call for UID. In means incoming call for UID. "From" contains phone numbers that initiated the call. "To" contains phone numbers that answered the call.
 
+## Table "Call_forwarding"
 
+This table contains call forwarding rules for users. As I understand this table is using by any routing 
+service. The user notes the call forwarding number which is saved in this table. Then the routing service apply the table and makes the forwarding.
 
-
+![](https://github.com/abakanova/test/blob/master/call_forwarding.JPG)
 
 
 ## First task.
