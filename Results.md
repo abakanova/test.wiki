@@ -20,6 +20,11 @@ As I understand table "Call_logs" consists information about calls. It shows whi
 So I may count the duration of each call.
 
 ![](https://github.com/abakanova/test/blob/master/call_logs2.JPG)
+ There are two types of calls for UID. The UID field shows who took part in a call. Out means outgoing call for UID. In means incoming call for UID. "From" contains phone numbers that initiated the call. "To" contains phone numbers that answered the call.
+
+
+
+
 
 
 ## First task.
