@@ -44,21 +44,26 @@ This table shows a charge of all types of calls. But there is no information abo
 ![](https://github.com/abakanova/test/blob/master/rates.JPG)
 
 
-## First task.
+# First task.
 The first thing me to do is look through the call_logs table. I also read tho code from txt file before. 
-`SELECT * FROM newschema.call_logs;`
+
+![](https://github.com/abakanova/test/blob/master/call_logs1.JPG)
 
 So I can understand that table has an information about calls. The sum is 999. 
-`SELECT count(*) from newschema.call_logs;`
+
+![](https://github.com/abakanova/test/blob/master/First1.JPG)
 
 I need outgoing calls.
-`SELECT * FROM newschema.call_logs where call_dir='out';`
+
+![](https://github.com/abakanova/test/blob/master/First2.JPG)
 
 And I need to count all outgoing calls. The sum of outgoing calls is 472.
-`SELECT count(*) FROM newschema.call_logs where call_dir='out';`
+
+![](https://github.com/abakanova/test/blob/master/First3.JPG)
 
 But there are forwarding calls.  
- `SELECT * FROM call_logs log, call_forwarding forw where log.From=forw.From and log.To=forw.To;`
+
+![](https://github.com/abakanova/test/blob/master/First4.JPG)
 
 As I understand forwarding calls are the same outgoing calls if the price is equal for all outgoing calls.
 `SELECT * FROM call_logs log, call_forwarding forw `
