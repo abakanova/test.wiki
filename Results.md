@@ -32,7 +32,8 @@ So I may count the duration of each call.
 ## Table "Call_forwarding"
 
 This table contains call forwarding rules for users. As I understand this table is using by any routing 
-service. The user notes the call forwarding number which is saved in this table. Then the routing service apply the table and makes the forwarding.
+service. The user notes the number for forwarding. Then the routing service apply the table and makes the forwarding.
+If somebody calls to number in "From" column this call will be routed to number in "To" column.
 
 ![](https://github.com/abakanova/test/blob/master/call_forwarding.JPG)
 
