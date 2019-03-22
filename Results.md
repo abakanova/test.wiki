@@ -65,27 +65,21 @@ But there are forwarding calls.
 
 ![](https://github.com/abakanova/test/blob/master/First4.JPG)
 
-As I understand forwarding calls are the same outgoing calls if the price is equal for all outgoing calls.
-`SELECT * FROM call_logs log, call_forwarding forw `
-`where log.From=forw.From and log.To=forw.To and call_dir='out';`
-```
-149	out	521	502	90509	2019-03-07 17:37:54	2019-03-07 17:39:50	521	502
-689	out	525	888	65994	2019-03-07 17:39:01	2019-03-07 17:39:55	525	888
-```
+There are two forwarding outgoing calls. As I understand forwarding calls are the same outgoing calls if the price is equal for all outgoing calls.
+
+![](https://github.com/abakanova/test/blob/master/First5.JPG)
+
 Using JOIN I count all outgoing calls to phone numbers from Number table. The sum of these calls is 439.
-`select count(*) from call_logs`
-`join numbers on call_logs.To=numbers.Phone_Number`
-`where call_dir='out' and numbers.UID;`
+
+![](https://github.com/abakanova/test/blob/master/First6.JPG)
 
 But I need other outgoing calls. The sum is 33.
-`select count(*) from call_logs`
-`left join numbers on call_logs.To=numbers.Phone_Number`
-`where call_dir='out' and numbers.UID is NULL;`
+
+![](https://github.com/abakanova/test/blob/master/First7.JPG)
 
 If the price of one call is 0.04 total sum of all other outgoing calls is **1.32**.
-`select count(*)*0.04 as 'expenses' from call_logs`
-`left join numbers on call_logs.To=numbers.Phone_Number`
-`where call_dir='out' and numbers.UID is NULL;`
+
+![](https://github.com/abakanova/test/blob/master/First8.JPG)
 
 ## Second task
 As I understand there are two definition of active users. The first is about users with the most count of calls. Moreover there are more than one person with the same UID. So I need to choose user="name"+"UID". 
