@@ -102,4 +102,14 @@ If we need the total duration only of outgoing calls so we have another list
 
 ![](https://github.com/abakanova/test/blob/master/Second%205.JPG)
 
+## UML diagrams
+
+This diagram shows relations between tables. As I understand the table "Rates" has relations with another tables.  
+![](https://github.com/abakanova/test/blob/master/Untitled%20Diagram.jpg)
+
+This diagram shows the process of subscriber fee accruals. Charge of 0.04 is in case of outgoing call to phone numbers which aren't from table "Numbers".  
+![](https://github.com/abakanova/test/blob/master/subscriber%20fee%20accruals.jpg)
+
+This diagram shows the process of forwarding calls.
+![](https://github.com/abakanova/test/blob/master/Forwarding%20calls.jpg)
 
