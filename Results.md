@@ -113,3 +113,31 @@ This diagram shows the process of subscriber fee accruals. Charge of 0.04 is in 
 This diagram shows the process of forwarding calls.
 ![](https://github.com/abakanova/test/blob/master/Forwarding%20calls.jpg)
 
+## Third
+
+As I understand all billable calls were made bu users to phone numbers which aren't from "Numbers" table. That means I need the select from the first task. And I need to calculate charges for each of user. But I need to understand who is the user. Does the user is defined as UID or as phone number or as phone number+UID. As I know from the second task that one UID has different phone numbers and different names. That's why I define the user as phone number+UID. 
+I define phone numbers which made calls has the highest charges. I also think that one call costs 0,04.    
+
+![](https://github.com/abakanova/test/blob/master/Third%201.JPG)
+
+And also define UID which has the highest charges
+
+![](https://github.com/abakanova/test/blob/master/Third%202.JPG)
+
+Then I make two views for each of this selects
+
+![](https://github.com/abakanova/test/blob/master/Third%203.JPG)
+
+![](https://github.com/abakanova/test/blob/master/Third%204.JPG)
+
+So I have two phone numbers with highest charges and two UID with highest charges.
+
+![](https://github.com/abakanova/test/blob/master/Third%205.JPG)
+
+![](https://github.com/abakanova/test/blob/master/Third%206.JPG)
+
+I need user as UID+phone number so I have the next result.
+
+![](https://github.com/abakanova/test/blob/master/Third%207.JPG)
+
+There is one user with highest charges. 
