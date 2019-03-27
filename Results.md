@@ -115,14 +115,14 @@ This diagram shows the process of forwarding calls.
 
 ## Third
 
-As I understand all billable calls were made bu users to phone numbers which aren't from "Numbers" table. That means I need the select from the first task. And I need to calculate charges for each of user. But I need to understand who is the user. Does the user is defined as UID or as phone number or as phone number+UID. As I know from the second task that one UID has different phone numbers and different names. That's why I define the user as phone number+UID. 
-I define phone numbers which made calls has the highest charges. I also think that one call costs 0,04.    
+As I understand all billable calls were made by users to phone numbers which aren't from "Numbers" table. That means I need the select from the first task. And I need to calculate charges for each of user. But I need to understand who is the user. Does the user is defined as UID or as phone number or as phone number+UID. As I know from the second task that one UID has different phone numbers and different names. That's why I define the user as phone number+UID. 
+I define UID which has the highest charges. I also think that one call costs 0,04.    
 
 ![](https://github.com/abakanova/test/blob/master/Third%201.JPG)
 
-And also define UID which has the highest charges
+And also define phone numbers which has the highest charges
 
-![](https://github.com/abakanova/test/blob/master/Third%202.JPG)
+![](https://github.com/abakanova/test/blob/0afb8188a582dd6c01d07b9fd8c5bbe0957f43b4/Third%202.JPG)
 
 Then I make two views for each of this selects
 
@@ -134,7 +134,7 @@ So I have two phone numbers with highest charges and two UID with highest charge
 
 ![](https://github.com/abakanova/test/blob/master/Third%205.JPG)
 
-![](https://github.com/abakanova/test/blob/master/Third%206.JPG)
+![](https://github.com/abakanova/test/blob/1c8cde2ba0e6a324f7cf06cc44f11d2f53060c8c/Third%206.JPG)
 
 I need user as UID+phone number so I have the next result.
 
