@@ -45,98 +45,99 @@ This table shows a charge of all types of calls. But there is no information abo
 
 
 # First task.
-The first thing me to do is look through the call_logs table. I also read tho code from txt file before. 
+**1.** The first thing me to do is look through the call_logs table. I also read tho code from txt file before. 
 
-![](https://github.com/abakanova/test/blob/master/call_logs1.JPG)
+ ![](https://github.com/abakanova/test/blob/master/call_logs1.JPG)
 
-So I can understand that table has an information about calls. The sum is 999. 
+**2.** So I can understand that table has an information about calls. The sum is 999. 
 
 ![](https://github.com/abakanova/test/blob/master/First1.JPG)
 
-I need outgoing calls.
+**3.** I need outgoing calls.
 
 ![](https://github.com/abakanova/test/blob/master/First2.JPG)
 
-And I need to count all outgoing calls. The sum of outgoing calls is 472.
+**4.** And I need to count all outgoing calls. The sum of outgoing calls is 472.
 
 ![](https://github.com/abakanova/test/blob/master/First3.JPG)
 
-But there are forwarding calls.  
+**5.** But there are forwarding calls.  
 
 ![](https://github.com/abakanova/test/blob/master/First4.JPG)
 
-There are two forwarding outgoing calls. As I understand forwarding calls are the same outgoing calls if the price is equal for all outgoing calls.
+**6.** There are two forwarding outgoing calls. As I understand forwarding calls are the same outgoing calls if the price is equal for all outgoing calls.
 
 ![](https://github.com/abakanova/test/blob/master/First5.JPG)
 
-Using JOIN I count all outgoing calls to phone numbers from Number table. The sum of these calls is 439.
+**7.** Using JOIN I count all outgoing calls to phone numbers from Number table. The sum of these calls is 439.
 
 ![](https://github.com/abakanova/test/blob/master/First6.JPG)
 
-But I need other outgoing calls. The sum is 33.
+**8.** But I need other outgoing calls. The sum is 33.
 
 ![](https://github.com/abakanova/test/blob/master/First7.JPG)
 
-If the price of one call is 0.04 total sum of all other outgoing calls is **1.32**.
+**9.** If the price of one call is 0.04 total sum of all other outgoing calls is **1.32**.
 
 ![](https://github.com/abakanova/test/blob/master/First8.JPG)
 
-## Second task
-As I understand there are two definition of active users. The first is about users with the most count of calls. Moreover there are more than one person with the same UID. So I need to choose user="name"+"UID". 
+# Second task
+**1.** As I understand there are two definition of active users. The first is about users with the most count of calls. Moreover there are more than one person with the same UID. So I need to choose user="name"+"UID". 
 
 ![](https://github.com/abakanova/test/blob/master/Second%201.JPG)
 
-I also show the call direction.
+**2.** I also show the call direction.
 
 ![](https://github.com/abakanova/test/blob/master/Second%202.JPG)
 
-But also the most active users may have only outgoing calls.
+**3.** But also the most active users may have only outgoing calls.
 
 ![](https://github.com/abakanova/test/blob/master/Second%203.JPG)
 
-And another aspect is about total duration of calls. There are a list of top-10 with the longest calls. The sum is in seconds.
+**4.** And another aspect is about total duration of calls. There are a list of top-10 with the longest calls. The sum is in seconds.
 
 ![](https://github.com/abakanova/test/blob/905f2a82ad4cf39d16ada6f66d929253f4beff9a/Second%204.JPG)
 
-If we need the total duration only of outgoing calls so we have another list
+**5.** If we need the total duration only of outgoing calls so we have another list
 
 ![](https://github.com/abakanova/test/blob/master/Second%205.JPG)
 
-## UML diagrams
+# UML diagrams
 
-This diagram shows relations between tables. As I understand the table "Rates" has relations with another tables.  
+**1.** This diagram shows relations between tables. As I understand the table "Rates" has relations with another tables.  
 ![](https://github.com/abakanova/test/blob/master/Untitled%20Diagram.jpg)
 
-This diagram shows the process of subscriber fee accruals. Charge of 0.04 is in case of outgoing call to phone numbers which aren't from table "Numbers".  
+**2.** This diagram shows the process of subscriber fee accruals. Charge of 0.04 is in case of outgoing call to phone numbers which aren't from table "Numbers".  
 ![](https://github.com/abakanova/test/blob/master/subscriber%20fee%20accruals.jpg)
 
-This diagram shows the process of forwarding calls.
-![](https://github.com/abakanova/test/blob/master/Forwarding%20calls.jpg)
+**3.** This diagram shows an execution of second task. The most active user has the longest calls in this case.
+![](https://github.com/abakanova/test/blob/master/Second%20task2.jpg)
 
-## Third
 
-As I understand all billable calls were made by users to phone numbers which aren't from "Numbers" table. That means I need the select from the first task. And I need to calculate charges for each of user. But I need to understand who is the user. Does the user is defined as UID or as phone number or as phone number+UID. As I know from the second task that one UID has different phone numbers and different names. That's why I define the user as phone number+UID. 
+# Third
+
+**1.** As I understand all billable calls were made by users to phone numbers which aren't from "Numbers" table. That means I need the select from the first task. And I need to calculate charges for each of user. But I need to understand who is the user. Does the user is defined as UID or as phone number or as phone number+UID. As I know from the second task that one UID has different phone numbers and different names. That's why I define the user as phone number+UID. 
 I define UID which has the highest charges. I also think that one call costs 0,04.    
 
 ![](https://github.com/abakanova/test/blob/master/Third%201.JPG)
 
-And also define phone numbers which has the highest charges
+**2.** And also define phone numbers which has the highest charges
 
 ![](https://github.com/abakanova/test/blob/0afb8188a582dd6c01d07b9fd8c5bbe0957f43b4/Third%202.JPG)
 
-Then I make two views for each of this selects
+**3.** Then I make two views for each of this selects
 
 ![](https://github.com/abakanova/test/blob/master/Third%203.JPG)
 
 ![](https://github.com/abakanova/test/blob/master/Third%204.JPG)
 
-So I have two phone numbers with highest charges and two UID with highest charges.
+**4.** So I have two phone numbers with highest charges and two UID with highest charges.
 
 ![](https://github.com/abakanova/test/blob/master/Third%205.JPG)
 
 ![](https://github.com/abakanova/test/blob/1c8cde2ba0e6a324f7cf06cc44f11d2f53060c8c/Third%206.JPG)
 
-I need user as UID+phone number so I have the next result.
+**5.** I need user as UID+phone number so I have the next result.
 
 ![](https://github.com/abakanova/test/blob/master/Third%207.JPG)
 
