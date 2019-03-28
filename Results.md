@@ -114,7 +114,9 @@ This table shows a charge of all types of calls. But there is no information abo
 ![](https://github.com/abakanova/test/blob/master/Second%20task2.jpg)
 
 
-# Third
+# Third 
+
+## PART 1
 
 **1.** As I understand all billable calls were made by users to phone numbers which aren't from "Numbers" table. That means I need the select from the first task. And I need to calculate charges for each of user. But I need to understand who is the user. Does the user is defined as UID or as phone number or as phone number+UID. As I know from the second task that one UID has different phone numbers and different names. That's why I define the user as phone number+UID. 
 I define UID which has the highest charges. I also think that one call costs 0,04.    
@@ -142,3 +144,43 @@ I define UID which has the highest charges. I also think that one call costs 0,0
 ![](https://github.com/abakanova/test/blob/master/Third%207.JPG)
 
 There is one user with highest charges. 
+
+## PART 2
+
+**1.** Now I suppose the same way like in PART 1 but will think that one minute costs 0.04. In this case I need to define all users with billable calls, calculate duration of calls in seconds, estimate cost of calls and choose top 10 with the highest charges.
+
+**2.** I select billable calls and calculate the duration of these calls
+
+![](https://github.com/abakanova/test/blob/master/Third%202.1.JPG)
+
+**3.** The same select group by UID and formed as a view 
+
+![](https://github.com/abakanova/test/blob/master/Third%202.2.JPG)
+
+![](https://github.com/abakanova/test/blob/master/Third%202.4.JPG)
+
+**4.** The same select group by phone_number which made a call and formed as a view
+
+![](https://github.com/abakanova/test/blob/master/Third%202.3.JPG)
+
+![](https://github.com/abakanova/test/blob/master/Third%202.5.JPG)
+
+**5.** Then I calculate rounded cost of calls group by phone_number which made a call and formed as a view
+
+![](https://github.com/abakanova/test/blob/3790a2887e1e9471144d42dd5522f47d79001b77/Third%202.6.JPG)
+
+![](https://github.com/abakanova/test/blob/ac3cf64c69557c6a84d9973686156889d2cba03c/Third%202.8.JPG)
+
+**6.** Then I calculate rounded cost of calls group by UID and formed as a view
+
+![](https://github.com/abakanova/test/blob/389c81f1c82eb3ef210c5dca11169090753d180f/Third%202.7.JPG)
+
+![](https://github.com/abakanova/test/blob/ac3cf64c69557c6a84d9973686156889d2cba03c/Third%202.9.JPG)
+
+**7.** Using views I make a select of all users(UID+phone_number) with highest charges
+
+![](https://github.com/abakanova/test/blob/master/Third%202.10.JPG)
+
+**8.** But if I'll try to find names of users in previous step **7.** I won't find all of them. As I can see the table "accounts" doesn't have all UID from the table "call_logs". That means the table "account" doesn't have all information. Or I didn't understand the content of the table "call_logs" right.
+
+![](https://github.com/abakanova/test/blob/master/Third%202.11.JPG)
